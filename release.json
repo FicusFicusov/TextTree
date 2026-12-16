@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "web": "0.1.5",
+  "web": "0.1.6",
   "platforms": {
     "macos": {
       "version": "0.1.3",
