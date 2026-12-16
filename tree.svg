@@ -1,0 +1,31 @@
+<svg id="sprout" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <style>
+    /* The tab follows the browser. The launcher can request a fixed palette. */
+    :root { color-scheme: light dark; }
+    #light:target { color-scheme: light; }
+    #dark:target { color-scheme: dark; }
+  </style>
+  <g id="initial">
+    <g id="light">
+      <g id="dark">
+        <path fill="light-dark(#008455, #50d891)" d="M1 1H5V3H7V6H3V4H1Z"/>
+        <path fill="light-dark(#4b9815, #b7ef60)" d="M11 0H15V4H13V6H9V2H11Z"/>
+        <path id="capital-t" fill="light-dark(#101b14, #ffffff)" d="M2 7H14V10H10V16H6V10H2Z"/>
+      </g>
+    </g>
+  </g>
+  <defs>
+    <!-- Only the header references the full word. Both capitals use the same T. -->
+    <path id="letter-e" d="M2 18H12V20H14V27H5V29H13V32H2V30H0V21H2ZM5 21V24H10V21Z"/>
+    <g id="wordmark" fill="light-dark(#101b14, #ffffff)" shape-rendering="crispEdges">
+      <use href="#initial" transform="scale(2)"/>
+      <use href="#letter-e" x="28"/>
+      <path transform="translate(44)" d="M0 18H5V21H9V18H14V22H12V24H10V26H12V28H14V32H9V29H5V32H0V28H2V26H4V24H2V22H0Z"/>
+      <path transform="translate(60)" d="M2 14H7V18H11V22H7V28H11V32H4V30H2V22H0V18H2Z"/>
+      <use href="#capital-t" transform="translate(69) scale(2)"/>
+      <path transform="translate(99)" d="M0 18H5V20H7V18H11V22H7V24H5V32H0Z"/>
+      <use href="#letter-e" x="112"/>
+      <use href="#letter-e" x="128"/>
+    </g>
+  </defs>
+</svg>

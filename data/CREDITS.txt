@@ -1,0 +1,83 @@
+Словари TextTree
+
+Морфологические таблицы grammar.ts и relations-data.ts · CC BY-SA 3.0
+OpenCorpora, участники проекта, редакция 417150.
+Данные получены через pymorphy3-dicts-ru 2.4.417150.4580142.
+Для слов из локального списка выбрали по одной грамматической метке.
+Формы одной леммы объединили числовым кодом. Разметка сокращена и уточнена.
+В relations-data.ts отобраны формы и схемы склонения и спряжения.
+Это отдельные адаптации данных OpenCorpora, распространяемые под CC BY-SA 3.0.
+https://opencorpora.org/
+https://pypi.org/project/pymorphy3-dicts-ru/
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Ударения (выборка с прописной ударной гласной и полный индекс ru-stress.bin)
+Полный индекс хранит сжатые словоформы и позицию ударения, скрипт scripts/stress-index.mjs.
+RUAccent, Denis Petrov · MIT
+https://huggingface.co/ruaccent/accentuator
+https://huggingface.co/ruaccent/accentuator/blob/main/dictionary/accents.json.gz
+https://github.com/Den4ikAI/ruaccent
+
+Частотный список для indexes.ts и frequency.ts (отбор, нормализация, дополнение формами)
+University of Leeds Corpus, обработка hingston · CC BY 2.5
+https://github.com/hingston/russian
+https://creativecommons.org/licenses/by/2.5/
+
+Синонимы и антонимы (выборка однословных связей из dictionary.json)
+Словарь Н. Абрамова в обработке Egor Rudinsky. Для dictionary.json указана MIT.
+Из определения «Прот.» выбраны антонимы. Синонимы отобраны из объединённой базы.
+https://github.com/egorkaru/synonym_dictionary#license
+Тезаурус Михаила Королёва по словарю Н. Абрамова. GNU LGPL.
+https://raw.githubusercontent.com/LibreOffice/dictionaries/de00c9bd1dd88e8361b606996b0773d30bee772c/ru_RU/README_thes_ru_RU.txt
+В этой поставке применяется GNU LGPL 2.1. Полный текст в data/LGPL-2.1.txt.
+16 декабря 2026 года. Тезаурус выделен в отдельный файл. Изменения TextTree — отбор однословных связей, удаление повторов и подготовка обратных связей.
+В data/thesaurus-*.js находятся редактируемые строки словаря. Первое слово в строке — запрос, за ним через пробел идут ответы.
+Для замены достаточно отредактировать строки в локальной копии этого файла до первого запуска. Дополнительная сборка не требуется.
+Для проверки изменённых данных в том же браузере используйте другой локальный адрес, чтобы не затрагивать сохранённые песни.
+В data/morphology-*.js отдельно доступны таблицы словоформ OpenCorpora (CC BY-SA 3.0).
+В data/lexicon-*.js находятся ударения и порядок частот, указанные выше.
+
+Идеи и теги TextTree. Данные музыкальных рейтингов не входят в эту сборку.
+
+Copyright 2026 Denis Petrov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+Data files are derived from the *University of Leeds Corpus*, found [here](http://corpus.leeds.ac.uk/frqc/internet-ru.num), and distributed under the [Creative Commons (CC BY) Attribution](https://creativecommons.org/licenses/by/2.5/) license. Corpus editing and cleanup by hingston.
+
+
+MIT License
+
+Copyright (c) 2017 Egor Rudinsky
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+SHA-256 источников
+https://huggingface.co/ruaccent/accentuator/resolve/main/dictionary/accents.json.gz  aa460ebba90de00fbbf3d41d121961f605b98667e45efb7920f127473b15515e
+https://raw.githubusercontent.com/hingston/russian/master/100000-russian-words.txt  00b926e783978b39d7932096470941340cab6807b76f25910e6ec68375efadd5
+https://raw.githubusercontent.com/egorkaru/synonym_dictionary/master/dictionary.json  357f94cc3694f355ec5460daf174a3954d039977f89e168d9aa72f9267d42b47
+https://raw.githubusercontent.com/Den4ikAI/ruaccent/main/LICENSE  5ccb796d1fa25aeec0cc7d3ada4915963cec3b7cacfa2cb39ce00c65761e7ad6
+https://raw.githubusercontent.com/hingston/russian/master/LICENSE.md  5b28d0fe62b3afb9a5915b92f5179ed2c10e79a43f0d98f30623f2c8c3ddf124
+https://raw.githubusercontent.com/egorkaru/synonym_dictionary/master/LICENSE  8f02040e49ae0ab58caa4edcc5635bb88e06f5733da2bad5489712d4c7132f77
