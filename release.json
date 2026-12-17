@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "web": "0.1.9",
+  "web": "0.1.10",
   "platforms": {
     "macos": {
-      "version": "0.1.9",
-      "download": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.9/TextTree.dmg",
-      "pkg": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.9/TextTree.pkg"
+      "version": "0.1.10",
+      "download": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.10/TextTree.dmg",
+      "pkg": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.10/TextTree.pkg"
     },
     "windows": {
-      "version": "0.1.9",
-      "download": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.9/TextTree-Windows-x64-Setup.exe"
+      "version": "0.1.10",
+      "download": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.10/TextTree-Windows-x64-Setup.exe"
     },
     "android": {
-      "version": "0.1.9",
-      "download": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.9/TextTree.apk"
+      "version": "0.1.10",
+      "download": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.10/TextTree.apk"
     },
     "linux": {
-      "version": "0.1.9",
-      "download": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.9/TextTree_0.1.9_amd64.deb"
+      "version": "0.1.10",
+      "download": "https://github.com/FicusFicusov/TextTree/releases/download/v0.1.10/TextTree_0.1.10_amd64.deb"
     }
   }
 }
